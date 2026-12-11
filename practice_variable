@@ -1,0 +1,11 @@
+create database parul;
+use parul;
+create table students2(
+id int primary key,
+name varchar(50) ,
+age int
+);
+
+insert into students2 values (1,'arjun',21),(2,'raju',31);
+select * from students2;
+ALTER TABLE students2 MODIFY id INT AUTO_INCREMENT PRIMARY KEY;
