@@ -1,0 +1,17 @@
+create database pratice;
+use pratice;
+create table employee(
+emp_id  int primary key,
+name   varchar(20),
+department varchar(20),
+salary  decimal(10,2),
+hire_date  date,
+manager_id int
+);
+insert into employee(emp_id,name,department,salary,hire_date,manager_id)
+value 
+(1,"aayush","CSE",50000,17-03-2005,123), 
+(2,"abhay","DE",60000,17-03-2005,123),
+(3,"aman", "CDC",70000,17-03-2005,123);
+
+select* from employee;
